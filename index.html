@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Parliament Members of Nepal</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Parliament Members of Nepal</h1>
+            <p>Database and Visualization</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="parliament-chart">
+            <div id="chart-container">
+                <!-- SVG map will be injected here -->
+            </div>
+            <div id="party-legend" class="legend"></div>
+        </section>
+
+        <section class="controls">
+            <input type="text" id="search-input" placeholder="Search members by name...">
+            <select id="party-filter">
+                <option value="all">All Parties</option>
+            </select>
+        </section>
+
+        <section class="members-grid" id="members-grid">
+            <!-- Cards will be dynamically inserted here -->
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Parliament Members of Nepal database.</p>
+        </div>
+    </footer>
+
+    <!-- Include data first -->
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
